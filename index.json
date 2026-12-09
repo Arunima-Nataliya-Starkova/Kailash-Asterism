@@ -1,0 +1,41 @@
+{
+  "id": "kailash",
+  "region": "World",
+  "classification": [
+    "personal"
+  ],
+  "fallback_to_international_names": true,
+  "asterisms": [
+    {
+      "id": "AST kailash Kai",
+      "common_name": {
+        "english": "Kailash"
+      },
+      "lines": [
+        [
+          94779,
+          95853,
+          99848,
+          102098,
+          103413,
+          104732,
+          95947,
+          94779
+        ],
+        [
+          94779,
+          100453,
+          104732
+        ],
+        [
+          102098,
+          100453,
+          98110,
+          95947
+        ]
+      ]
+    }
+  ],
+  "constellations": [],
+  "common_names": {}
+}
