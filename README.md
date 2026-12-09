@@ -111,6 +111,16 @@ https://orcid.org/0009-0006-4194-9249
 Original public presentation:
 https://t.me/nata_kalakar/221
 
+**Updated publication — Version 1.1**
+
+Includes the tested Stellarium sky culture package and two demonstration images.
+
+https://doi.org/10.5281/zenodo.25005087
+
+**All versions — Concept DOI:**
+
+https://doi.org/10.5281/zenodo.24993971
+
 ## Citation
 
 Starkova, A. N. (2026). Kailash Asterism: The Celestial Image of Mount Kailash in Cygnus. Version 1.0. Zenodo.
