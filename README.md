@@ -4,7 +4,7 @@
 
 **Created by Arunima Nataliya Starkova**
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24993972-blue)](https://doi.org/10.5281/zenodo.24993971)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24993971-blue)](https://doi.org/10.5281/zenodo.24993971)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4194--9249-green)](https://orcid.org/0009-0006-4194-9249)
 [![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 ![Stellarium](https://img.shields.io/badge/Tested%20with-Stellarium%2026.3-blue)
