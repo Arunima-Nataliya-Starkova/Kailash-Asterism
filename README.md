@@ -4,7 +4,7 @@
 
 **Created by Arunima Nataliya Starkova**
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24993971-blue)](https://doi.org/10.5281/zenodo.24993971)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993971.svg)](https://doi.org/10.5281/zenodo.24993971)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4194--9249-green)](https://orcid.org/0009-0006-4194-9249)
 [![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 ![Stellarium](https://img.shields.io/badge/Tested%20with-Stellarium%2026.3-blue)
@@ -117,20 +117,32 @@ Includes the tested Stellarium sky culture package and two demonstration images.
 
 https://doi.org/10.5281/zenodo.25005087
 
+**Latest Publication (Version 1.2)**
+
+Published on December 25, 2026.
+
+Includes bilingual technical passports, technical fact sheets,
+observation guides, the stellar reference catalogue,
+and geometric and coordinate charts.
+
+https://doi.org/10.5281/zenodo.25628460
+
 **All versions — Concept DOI:**
 
 https://doi.org/10.5281/zenodo.24993971
 
 ## Citation
 
-Starkova, A. N. (2026). Kailash Asterism: The Celestial Image of Mount Kailash in Cygnus. Version 1.0. Zenodo.
-https://doi.org/10.5281/zenodo.24993972
+Starkova, A. N. (2026). Kailash Asterism: The Celestial Image
+of Mount Kailash in Cygnus (Version 1.2). Zenodo.
+https://doi.org/10.5281/zenodo.25628460
 
 ## Project Timeline
 
 - October 28, 2026 — Original creation and public presentation.
 - December 9, 2026 — Publication of the research report on Zenodo.
 - December 9, 2026 — Digital implementation and first successful visualization in Stellarium.
+- December 25, 2026: Publication of expanded technical and observational documentation on Zenodo (Version 1.2).
 - June 2027 — Planned astronomical observation from the Mount Kailash region.
 
 ## Stellarium Community Discussion
